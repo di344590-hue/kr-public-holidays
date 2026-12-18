@@ -13,7 +13,7 @@ Korean public holidays for JavaScript — lunar holidays, substitute holidays (�
 ## 설치 / Install
 
 ```bash
-npm install github:di344590-hue/my-first-project
+npm install github:di344590-hue/kr-public-holidays
 ```
 
 ## 사용법 / Usage
